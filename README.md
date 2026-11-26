@@ -80,6 +80,8 @@ cd vue-glasses-app
 ```bash
 npm install
 ```
+> **Windows PowerShell note:** If PowerShell says `npm.ps1 cannot be loaded because running scripts is disabled on this system`, either use **Command Prompt (`cmd`)**, use `npm.cmd install` / `npx.cmd expo start`, or enable local scripts once in PowerShell with:
+> `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`
 
 ### 3. Run the app
 
